@@ -8,6 +8,7 @@
 .logo {
     font-size: 24px;
     color: #f9faf8;
+    margin: 12px;
 }
 
 .header ul {
@@ -15,5 +16,32 @@
     display: flex;
     font-size: 18px;
     color: #e5e7eb;
-    gap: 8px;
+    gap: 16px;
+    margin: 12px;
+}
+
+.section-one {
+    display: flex;
+    padding: 18px;
+}
+
+.section-one .left-side
+.section-one .right-side {
+    width: 50%;
+}
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+}
+
+.right-side img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.button {
+    max-width: 80px;
 }
