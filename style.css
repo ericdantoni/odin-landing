@@ -101,3 +101,34 @@
     padding: 24px;
     margin: 16px;
 }
+
+.section-three {
+    display: flex;
+    flex-direction: column;
+    background-color: #e5e7eb;
+    padding: 48px 0;
+}
+
+.total-quote {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    justify-content: center;
+    align-items: center;
+}
+
+.testify {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    text-align: right;
+}
+
+.section-four {
+    background-color: #3882f6;
+}
