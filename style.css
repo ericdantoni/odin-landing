@@ -130,5 +130,39 @@
 }
 
 .section-four {
-    background-color: #3882f6;
+    padding: 80px 0;
 }
+
+.cta-box {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #3882f6;
+    border-radius: 8px;
+    padding: 30px 60px;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-four button {
+    padding: 8px 24px;
+    border-radius: 4px;
+    border: 2px solid;
+    background-color: #3882f6;
+    color: #e5e7eb;
+    border-color: #f9faf8;
+}
+
+.cta-text {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 8px;
+}
+
